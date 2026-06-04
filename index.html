@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mi Empresa</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+
+body{
+    background:#ececec;
+    margin:0;
+}
+
+/* ENCABEZADO */
+
+.header{
+    width:60%;
+    margin:auto;
+    background:#003f4f;
+    padding:15px 25px;
+    color:white;
+
+    display:flex;
+    align-items:center;
+}
+
+.logo{
+    width:90px;
+    margin-right:80px;
+}
+
+.logo img{
+    width:500%;
+}
+
+.titulo{
+    font-family:Georgia, serif;
+}
+
+.titulo h1{
+    margin:0;
+    font-size:26px;
+}
+
+.titulo p{
+    margin-top:5px;
+    font-size:15px;
+}
+
+/* BARRAS */
+
+.barra{
+    width:62%;
+    margin:4px auto;
+    background:#003f4f;
+    color:white;
+    text-align:center;
+    border-radius:8px;
+    padding:4px;
+
+    font-family:Georgia, serif;
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* PANEL */
+
+.panel{
+    width:62%;
+    margin:10px auto;
+    background:white;
+
+    border:1px solid #bfc8cc;
+    border-radius:10px;
+
+    padding:10px;
+}
+
+.panel-titulo{
+    background:#003f4f;
+    color:white;
+
+    text-align:center;
+
+    padding:8px;
+
+    border-radius:8px;
+
+    font-family:Georgia, serif;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.sello{
+    margin-top:35px;
+    margin-left:10px;
+
+    font-family:Georgia, serif;
+    font-size:16px;
+    font-weight:bold;
+}
+
+.info-titulo{
+    text-align:center;
+
+    margin-top:50px;
+    margin-bottom:35px;
+
+    font-family:Georgia, serif;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.info{
+    padding:0 10px;
+
+    font-family:"Courier New", monospace;
+    font-size:16px;
+    line-height:1.1;
+}
+
+.tabla{
+    width:80%;
+    margin-top:15px;
+
+    font-family:"Courier New", monospace;
+
+    border-collapse:collapse;
+}
+
+.tabla th{
+    text-align:left;
+    padding-bottom:10px;
+}
+
+.tabla td{
+    padding:5px 0;
+}
+
+.btn{
+    margin-top:25px;
+
+    background:#003f4f;
+    color:white;
+
+    border:2px solid #001e25;
+    border-radius:25px;
+
+    padding:10px 25px;
+
+    cursor:pointer;
+
+    font-family:Georgia, serif;
+}
+
+.btn:hover{
+    opacity:.9;
+}
+
+/* FOOTER */
+
+.footer{
+    width:62%;
+    margin:20px auto;
+
+    background:#003f4f;
+
+    color:white;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:170px;
+
+    padding:8px 15px;
+}
+
+.redes{
+    display:flex;
+    gap:10px;
+}
+
+.redes img{
+    width:22px;
+    height:22px;
+}
+
+.direccion{
+    font-family:"Times New Roman", serif;
+    font-size:16px;
+}
+
+@media(max-width:900px){
+
+    .header,
+    .barra,
+    .panel,
+    .footer{
+        width:95%;
+    }
+
+    .footer{
+        flex-direction:column;
+        gap:10px;
+        text-align:center;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+
+    <div class="logo">
+        <img src="https://www.ujat.mx/Content/images/escudo.png">
+    </div>
+
+
+
+</div>
+<br><br>
+<div class="barra">
+    Secretaría de Servicios Académicos
+</div>
+
+<div class="barra">
+    Dirección de Servicios Escolares
+</div>
+
+<div class="barra">
+    Validación de Documentos
+</div>
+
+<div class="panel">
+
+    <div class="panel-titulo">
+        Constancia de Estudios
+    </div>
+
+    <div class="sello">
+        Código de validación:
+       d08aadfae46604abce30f29eecbbab4f83e3ccbeda05317adef8d81d0c30de77
+    </div>
+
+    <div class="info-titulo">
+        Datos Importantes del Documento
+    </div>
+
+    <div class="info">
+
+Constancia: SEL-003 EGRESADO CON CALIFICACIONES<br>
+
+Folio: 767547<br>
+
+Matrícula: 252N4399<br>
+
+Nombre: Isaias Rodriguez Vazquez<br>
+
+Centro de Fomento al Deporte<br>
+
+Taller: Fútbol Soccer<br>
+
+Trámite: 3373329<br>
+
+Fecha de expedición: 27/05/2026 23:11:18<br>
+
+Promedio General: 8 (ocho punto cero cero)<br>
+
+% Avance de Créditos: 100
+
+<br><br>
+
+Calificaciones:
+
+<table class="tabla">
+
+<tr>
+<td>A S I G N A T U R A S</td>
+<td>CALIFICACIÓN</td>
+</tr>
+
+<tr>
+<td>
+<div class="periodo">
+    <div style="text-align:center;">
+        Semestre Agosto 2025 - Febrero 2026
+    </div>
+</div>
+Futbol Soccer<br>
+</td>
+
+<td>
+8 ocho
+</td>
+</tr>
+
+</table>
+
+Promedio del semestre: 8.00
+
+    </div>
+
+    <button class="btn">
+        Salir
+    </button>
+
+</div>
+
+<div class="footer">
+    <div class="redes">
+
+        <i class="fa-brands fa-x-twitter"></i>
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-tiktok"></i>
+
+    </div>
+
+    <div class="direccion">
+        	Av. Universidad s/n, Zona de la Cultura, Col. Magisterial, Vhsa, Centro, Tabasco, Mex. C.P. 86040. Tel (993) 358 15 00
+    </div>
+
+</div>
+
+</body>
+</html>
+
